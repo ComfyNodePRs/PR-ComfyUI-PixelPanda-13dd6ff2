@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-pixelpanda"
+description = "PixelPanda AI image tools for ComfyUI: remove background, upscale, enhance, remove text, prompt edit (cloud API)."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/RyanKramer/ComfyUI-PixelPanda"
+
+[tool.comfy]
+PublisherId = "pixelpanda"
+DisplayName = "PixelPanda AI Image Tools"
+Icon = "https://pixelpanda.ai/static/images/pixelpanda-128.png"
